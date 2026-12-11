@@ -1,0 +1,43 @@
+#Login-Card {
+  width: 75%;
+  color: hwb(0 42% 22%);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  padding: 25px;
+  margin: auto;
+  margin-top: 80px;
+  background-color:hwb(159 77% 16%);
+  border: 2px solid hwb(0 8% 89%);
+  border-radius: 10px;
+}
+
+#username {
+  background-color: hwb(351 69% 23%);
+  color: lab(0% 0 0);
+  text-align: center;
+  padding: 10px;
+  margin-top: 10px;
+  border: 2px solid hwb(0 96% 4%);
+  border-radius: 10px;
+}
+
+#password {
+  background-color: hwb(351 69% 23%);
+  color: black;
+  text-align: center;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 10px;
+  border: 2px solid hwb(0 96% 4%);
+}
+
+button {
+  background-color: hwb(351 69% 23%);
+  color:black;
+  text-align: center;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 10px;
+  border: 2px solid hwb(0 96% 4%);
+}
